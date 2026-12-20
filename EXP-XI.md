@@ -1,4 +1,4 @@
-# Power Spectral Analysis of EEG Signal
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 22 AM (2)" src="https://github.com/user-attachments/assets/4189a013-3586-463b-9f2d-1a7d4b04de54" /><img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 22 AM (3)" src="https://github.com/user-attachments/assets/fc0d43e2-a80c-4d5f-b685-4fe5d041b6fd" /><img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 22 AM (3)" src="https://github.com/user-attachments/assets/c62d76fd-d17f-45a1-b22b-378809f04be1" /># Power Spectral Analysis of EEG Signal
 # AIM :
 
 To perform spectral analysis of an EEG signal using FFT in MATLAB.
@@ -28,7 +28,16 @@ Spectral analysis helps in identifying EEG rhythms such as alpha and beta waves,
 
 # MATLAB CODE :
 
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 22 AM (2)" src="https://github.com/user-attachments/assets/5fa5a002-38e0-4ff9-9363-1996c38fa802" />
+
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 22 AM (3)" src="https://github.com/user-attachments/assets/c20ee8f7-8faa-4836-b763-7d6829a7a9c4" />
+
 # OUTPUT GRAPH :
+
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 22 AM (1)" src="https://github.com/user-attachments/assets/f64c3305-cb37-4a43-90bc-906a75fdca29" />
 
 # RESULT :
 The EEG signal spectrum was successfully obtained using FFT and frequency components were analyzed.
