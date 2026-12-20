@@ -32,7 +32,16 @@ h(n)=h_d (n)⋅w(n)
 
 # MATLAB CODE :
 
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (16)" src="https://github.com/user-attachments/assets/ed4b88bf-8a72-4df0-ae16-3a899a68b28a" />
+
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (17)" src="https://github.com/user-attachments/assets/d404d0e3-667e-4b0e-b069-dfe15e0919e6" />
+
 # OUTPUT GRAPH :
+
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (15)" src="https://github.com/user-attachments/assets/0fb4a298-9508-4a84-9685-a6d0c0b3e8fb" />
 
 # RESULT :
 The FIR filter was designed using Hanning window.
