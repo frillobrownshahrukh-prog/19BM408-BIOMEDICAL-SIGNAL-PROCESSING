@@ -29,7 +29,17 @@ Where:
 
 # MATLAB CODE :
 
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 20 AM (4)" src="https://github.com/user-attachments/assets/551ab6b0-f48c-4a2e-8c1a-fb709a987225" />
+
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 20 AM (5)" src="https://github.com/user-attachments/assets/0cbe263e-feb9-42ba-b8e8-79e38a29d97c" />
+
 # OUTPUT GRAPH :
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 20 AM (3)" src="https://github.com/user-attachments/assets/5d37a425-66c6-4aac-9cb8-8a0a0b80e950" />
+
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 20 AM (6)" src="https://github.com/user-attachments/assets/65fa679d-cccd-4700-b390-1675541f0261" />
 
 # Result :
 Thus, the Discrete Fourier Transform of the given discrete-time signal was successfully computed and plotted using MATLAB.
