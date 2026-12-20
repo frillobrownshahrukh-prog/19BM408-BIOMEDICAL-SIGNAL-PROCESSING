@@ -31,7 +31,22 @@ Where hd(n) is ideal impulse response.
 
 # MATLAB CODE :
 
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (12)" src="https://github.com/user-attachments/assets/b22708e0-1650-436d-8b8f-0c4da70f0ae9" />
+
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (13)" src="https://github.com/user-attachments/assets/0231e44a-0669-4799-ba1a-a6a314a77233" />
+
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (14)" src="https://github.com/user-attachments/assets/801f997b-7086-4a1e-8159-0550df2ab25d" />
+
 # OUTPUT GRAPH :
+
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (10)" src="https://github.com/user-attachments/assets/c4c0b367-0248-4f4f-836d-08d264ebcf4f" />
+
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 21 AM (11)" src="https://github.com/user-attachments/assets/d48154b6-1e09-4545-a6eb-1d13eb7baf7a" />
 
 # RESULT :
 The FIR filter was designed using Hamming window .
