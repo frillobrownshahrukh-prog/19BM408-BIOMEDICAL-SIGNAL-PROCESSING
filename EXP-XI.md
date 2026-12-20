@@ -1,4 +1,4 @@
-<img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 22 AM (2)" src="https://github.com/user-attachments/assets/4189a013-3586-463b-9f2d-1a7d4b04de54" /><img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 22 AM (3)" src="https://github.com/user-attachments/assets/fc0d43e2-a80c-4d5f-b685-4fe5d041b6fd" /><img width="720" height="1280" alt="WhatsApp Image 2026-12-20 at 9 24 22 AM (3)" src="https://github.com/user-attachments/assets/c62d76fd-d17f-45a1-b22b-378809f04be1" /># Power Spectral Analysis of EEG Signal
+# Power Spectral Analysis of EEG Signal
 # AIM :
 
 To perform spectral analysis of an EEG signal using FFT in MATLAB.
